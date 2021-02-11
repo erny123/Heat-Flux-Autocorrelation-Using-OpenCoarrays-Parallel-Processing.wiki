@@ -9,7 +9,7 @@ Once the above are installed compilation is possible.
 For example: `/HOME/open-coarrays-2.8.0/prerequisites/builds/opencoarrays/2.7.1/bin`
 In this directory you will find: `caf` and `cafrun`
 
-2. Compile: caf acorr_coarray.f90 -o acorr.o
+2. Compile: c`af acorr_coarray.f90 -o acorr.o`
 
 **Running**
 To run simply use it as you would an MPI executable but using cafrun. For example: 
